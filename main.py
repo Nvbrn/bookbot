@@ -1,17 +1,10 @@
-def get_book_text(filepath):
+from stats import book_word_count, book_character_count
 
-    with open(filepath) as f:
-        file_contents = f.read()
-    
-    return file_contents
-
-def book_word_count(filepath):
-    with open(filepath) as f:
-        word_count = len(f.read().split())
-        return (f"{word_count} words found in the document")
+filepath = "books/frankenstein.txt"
 
 def main():
-    print(book_word_count("books/frankenstein.txt"))
+    print(book_word_count(filepath))
+    print(book_character_count(filepath))
 
 if __name__ == "__main__":
     main()
