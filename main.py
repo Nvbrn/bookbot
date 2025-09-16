@@ -1,10 +1,11 @@
-from stats import book_word_count, book_character_count
+from stats import book_word_count, book_character_count, book_report_sort
 
 filepath = "books/frankenstein.txt"
 
 def main():
-    print(book_word_count(filepath))
-    print(book_character_count(filepath))
+   print(book_word_count(filepath))
+   total_characters = (book_character_count(filepath))
+   print(book_report_sort(total_characters))
 
 if __name__ == "__main__":
     main()
