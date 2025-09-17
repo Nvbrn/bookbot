@@ -1,6 +1,11 @@
 from stats import book_word_count, book_character_count, book_report_sort
+import sys
 
-filepath = "books/frankenstein.txt"
+if len(sys.argv) >= 2:
+    print(f"Usage: Python3 main.py {sys.argv[0]} <arg1> <arg2>")
+    filepath = sys.argv[1]
+else:
+    sys.exit(1)
 
 def main():
    print(book_word_count(filepath))
